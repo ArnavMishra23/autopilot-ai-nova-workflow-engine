@@ -41,6 +41,26 @@ Run the application:
 
 streamlit run app.py
 
+## AWS Setup (Amazon Bedrock)
+
+This project uses **Amazon Nova via Amazon Bedrock** to generate workflow plans.
+
+Before running the application, configure AWS credentials:
+
+aws configure
+
+Provide the following:
+
+AWS Access Key ID  
+AWS Secret Access Key  
+Region: us-east-1  
+
+Make sure your AWS account has access to **Amazon Bedrock** and the **Amazon Nova Lite model**.
+
+Once configured, run the application:
+
+streamlit run app.py
+
 ## Hackathon
 
 Built for the **Amazon Nova AI Hackathon**.
